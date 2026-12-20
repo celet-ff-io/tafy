@@ -77,11 +77,11 @@ export interface InitOutput {
     readonly tafy_worker_main: () => void;
     readonly tafy_worker_storage_diag: () => void;
     readonly tafy_worker_storage_selftest: () => void;
-    readonly wasm_bindgen_f46a8e7005748a90___convert__closures_____invoke___js_sys_1163be8f52484f0d___Function_fn_wasm_bindgen_f46a8e7005748a90___JsValue_____wasm_bindgen_f46a8e7005748a90___sys__Undefined___js_sys_1163be8f52484f0d___Function_fn_wasm_bindgen_f46a8e7005748a90___JsValue_____wasm_bindgen_f46a8e7005748a90___sys__Undefined_______true_: (a: number, b: number, c: any, d: any) => void;
-    readonly wasm_bindgen_f46a8e7005748a90___convert__closures_____invoke___wasm_bindgen_f46a8e7005748a90___JsValue__core_ed718c3d60ebd546___result__Result_____wasm_bindgen_f46a8e7005748a90___JsError___true_: (a: number, b: number, c: any) => [number, number];
-    readonly wasm_bindgen_f46a8e7005748a90___convert__closures_____invoke___wasm_bindgen_f46a8e7005748a90___JsValue______true_: (a: number, b: number, c: any) => void;
-    readonly wasm_bindgen_f46a8e7005748a90___convert__closures_____invoke___web_sys_131d7052e1a819a5___features__gen_MessageEvent__MessageEvent______true_: (a: number, b: number, c: any) => void;
-    readonly wasm_bindgen_f46a8e7005748a90___convert__closures_____invoke_______true_: (a: number, b: number) => void;
+    readonly wasm_bindgen_f8a30b98f8b546b5___convert__closures_____invoke___js_sys_dd49c40fa0e275fb___Function_fn_wasm_bindgen_f8a30b98f8b546b5___JsValue_____wasm_bindgen_f8a30b98f8b546b5___sys__Undefined___js_sys_dd49c40fa0e275fb___Function_fn_wasm_bindgen_f8a30b98f8b546b5___JsValue_____wasm_bindgen_f8a30b98f8b546b5___sys__Undefined_______true_: (a: number, b: number, c: any, d: any) => void;
+    readonly wasm_bindgen_f8a30b98f8b546b5___convert__closures_____invoke___wasm_bindgen_f8a30b98f8b546b5___JsValue__core_14224ea893c4cc80___result__Result_____wasm_bindgen_f8a30b98f8b546b5___JsError___true_: (a: number, b: number, c: any) => [number, number];
+    readonly wasm_bindgen_f8a30b98f8b546b5___convert__closures_____invoke___wasm_bindgen_f8a30b98f8b546b5___JsValue______true_: (a: number, b: number, c: any) => void;
+    readonly wasm_bindgen_f8a30b98f8b546b5___convert__closures_____invoke___web_sys_e8afa2dac9399b7e___features__gen_MessageEvent__MessageEvent______true_: (a: number, b: number, c: any) => void;
+    readonly wasm_bindgen_f8a30b98f8b546b5___convert__closures_____invoke_______true_: (a: number, b: number) => void;
     readonly __wbindgen_malloc: (a: number, b: number) => number;
     readonly __wbindgen_realloc: (a: number, b: number, c: number, d: number) => number;
     readonly __wbindgen_free: (a: number, b: number, c: number) => void;
