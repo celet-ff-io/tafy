@@ -52,7 +52,7 @@ export function tafy_worker_storage_diag(): void;
 
 /**
  * The storage face's self-test (usable before the core's pump ask
- * lands in 106): open the store, write, append, rename, exists,
+ * lands in zconn): open the store, write, append, rename, exists,
  * read back, read dirs — then leave the results as console logs.
  */
 export function tafy_worker_storage_selftest(): void;
